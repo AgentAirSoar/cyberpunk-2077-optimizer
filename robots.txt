@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://agentairsoar.github.io/cyberpunk-2077-optimizer/sitemap.xml
