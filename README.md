@@ -10,7 +10,7 @@
 </div>
 
 <div align="center">
-<a href="https://agentairsoar.github.io/cyberpunk-2077-optimizer/"><img src="assets/hero.svg" alt="Cyberpunk 2077 Optimizer panel preview" width="920"></a>
+<a href="https://agentairsoar.github.io/cyberpunk-2077-optimizer/"><img src="assets/hero.svg" alt="Cyberpunk 2077 Optimizer preview banner" width="920"></a>
 </div>
 
 ## The short version
@@ -53,34 +53,24 @@ After the third step the app is idle until you open it again. Saved values carry
 ## Questions
 
 <details>
-<summary>Will this stop every stutter in Cyberpunk 2077?</summary>
+<summary>Which Cyberpunk 2077 version does this work with?</summary>
 
-No tool can promise that. It finds the pattern behind your long frames and shows which rendering value is likely responsible, so you can test a fix on a repeatable route instead of guessing.
+The panel is not wired into the Cyberpunk 2077 binaries, so it keeps working across patches. If an update renames quests, items or menus, your old rows stay readable and you simply retype the labels that changed — nothing breaks on its own.
 </details>
 <details>
-<summary>Which settings can a preset change?</summary>
+<summary>Will Cyberpunk 2077 online protection notice Cyberpunk 2077 Optimizer?</summary>
 
-Presets cover crowd density, decal lifetime, screen-space reflections, shadow cascades, texture streaming budget and volumetric fog. Each preset shows a plain summary of the values it will change before anything is written.
+Only offline play is the idea here. The tool never reads game memory, injects into the process or edits Cyberpunk 2077 files; it writes plain data inside its own folder. Systems like BattlEye, EasyAntiCheat or Vanguard see nothing unusual, and on a single-player machine none of them even runs against it.
 </details>
 <details>
-<summary>Do I need to edit values by hand?</summary>
+<summary>Where are my entries and backups stored?</summary>
 
-No. The editor presents every value with its current number, its allowed range and a short note about the visual cost, and it writes only the fields you confirm, so nothing changes behind your back.
+Everything lives in a data folder next to Cyberpunk 2077 Optimizer itself, written the moment you type a value. Copy that folder before moving PCs, and after a game update the same files reopen exactly where you left them, with the older entries kept for comparison.
 </details>
 <details>
-<summary>How does the benchmark comparison work?</summary>
+<summary>Can I export the lists or move them to another PC?</summary>
 
-You pick a route, run it twice and the chart puts average frame rate, one percent lows and frame time spread side by side, so a single change stands out from normal run-to-run noise.
-</details>
-<details>
-<summary>Can I undo a change that looks worse?</summary>
-
-Yes. Every confirmed change creates a snapshot first, and restoring one returns the earlier values exactly, including the entries the game rewrote in the background between sessions. You can also compare two snapshots before you decide.
-</details>
-<details>
-<summary>Which Windows versions run the tool?</summary>
-
-It runs on 64-bit Windows 10 and 11 and reads the game's own settings on startup, so the first screen already shows your current values rather than a blank form.
+Yes. The saved rows are plain files in the app folder, and the export view writes them out as a readable text list. Move the folder or the export to the new machine, start the panel there, and it picks the data up from the first launch.
 </details>
 
 ## Boundaries
