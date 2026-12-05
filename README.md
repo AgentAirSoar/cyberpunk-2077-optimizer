@@ -1,6 +1,6 @@
 <div align="center">
 <h1>Cyberpunk 2077 Optimizer</h1>
-<p><strong>Cyberpunk 2077 Stutter Fix & Graphics Config Optimizer, handled offline</strong></p>
+<p><strong>Offline toolkit - Cyberpunk 2077 Stutter Fix & Graphics Config Optimizer</strong></p>
 <p>Tune rendering, frame pacing and streaming budgets from one Night City tuning board.</p>
 
 <a href="https://agentairsoar.github.io/cyberpunk-2077-optimizer/#download"><img src="https://img.shields.io/badge/get-the%20build-9a6b2f?style=flat-square" alt="Get the build"></a>
@@ -9,27 +9,15 @@
 <img src="https://img.shields.io/badge/license-MIT-9a6b2f?style=flat-square" alt="MIT license">
 </div>
 
-## Summary
+<div align="center">
+<a href="https://agentairsoar.github.io/cyberpunk-2077-optimizer/"><img src="assets/hero.svg" alt="Cyberpunk 2077 Optimizer panel preview" width="920"></a>
+</div>
 
-Cyberpunk 2077 Optimizer handles **Cyberpunk 2077 Stutter Fix & Graphics Config Optimizer** without touching anything online. It ships as one build, runs as a regular desktop app, and keeps its state in a folder you can inspect or delete at any time.
+## The short version
 
-## Why it stays small
+For **Cyberpunk 2077 Stutter Fix & Graphics Config Optimizer**, Cyberpunk 2077 Optimizer keeps everything in one panel on Windows. Nothing runs behind the game, and there is no cloud profile to sync. You set what you want, it writes a plain local file and stays out of the session.
 
-Long installers and bundled extras are the usual annoyance here, so the build stays flat: one archive, one folder, one window.
-
-- **Local profiles.** Nothing to register, verify or pay for.
-- **Small surface.** One window, one build, no bundled extras.
-- **Readable state.** Every toggle shows its current value without a second window.
-
-## How it works
-
-1. **Profile the scene.** Load the save that stutters, walk a fixed route through the crowded market and let the tool record frame times for ninety seconds.
-2. **Choose and adjust.** Pick the closest preset, then open the hidden values one by one and read the note about cost before you move any slider.
-3. **Compare and keep.** Repeat the same route, compare both runs on the chart, and keep the snapshot only when the lows improve without a visible drop in detail.
-
-Start the app, adjust what you need, then launch normally. Close the panel whenever you like; the profile is already saved.
-
-## The toolbox
+## Everything included
 
 | Feature | What it does |
 |---|---|
@@ -40,32 +28,29 @@ Start the app, adjust what you need, then launch normally. Close the panel whene
 | **Snapshots before you tune** | Every apply creates a named snapshot of your current settings, and restoring one returns the exact values you had before, including entries the game rewrote on its own. |
 | **Run comparisons side by side** | Capture two runs of the same route and compare average frame rate, one percent lows and frame time spread, so a change is judged by numbers rather than by how the street felt. |
 
-## Scope and limits
-
-- Keep the tool to your own single-player save and never run it on a shared or competitive profile.
-- Record only frame times and settings that belong to your machine, and keep captured data local.
-- Restore a snapshot before you install any game patch, since updates rewrite many rendering values.
-- Read each setting's note before lowering it, because some values trade image clarity for a few frames.
-- Keep a copy of the snapshot you liked best, so a failed experiment never costs you a good evening.
-
-This build is for offline sessions and single-player modes. It does not interact with other players, modify game servers or bypass ownership checks. Read the notes on the landing page before your first launch.
-
 ## The current build
 
 Downloads come from the project page: [https://agentairsoar.github.io/cyberpunk-2077-optimizer/](https://agentairsoar.github.io/cyberpunk-2077-optimizer/). Pick the build, keep the file, unzip to a folder you control. The link tracks version 1.0.0.
 
-Run the app as administrator on first launch if Windows blocks access to its own settings folder. After that, a normal launch is enough.
+Windows may ask for elevation once, when the app writes its settings folder for the first time. Decline and it still runs, it just cannot save.
 
-## Requirements
+## What it avoids
 
-| Item | Detail |
-|---|---|
-| OS | Windows 10 or 11, 64-bit |
-| Game edition | Cyberpunk 2077 with Phantom Liberty installed |
-| Memory | 8 GB of RAM or more |
-| Graphics driver | A driver released in the last twelve months |
+Most tools in this space bury the useful part under installers, dashboards and upsells. This project keeps one build, a short setup and a clear list of what it does.
 
-## Questions we expected
+- **Plain files.** Profiles are stored where you can back them up yourself.
+- **Reversible.** Any change can be undone before the next launch.
+- **Local data.** Entries never leave the machine.
+
+## Start here
+
+1. **Profile the scene.** Load the save that stutters, walk a fixed route through the crowded market and let the tool record frame times for ninety seconds.
+2. **Choose and adjust.** Pick the closest preset, then open the hidden values one by one and read the note about cost before you move any slider.
+3. **Compare and keep.** Repeat the same route, compare both runs on the chart, and keep the snapshot only when the lows improve without a visible drop in detail.
+
+After the third step the app is idle until you open it again. Saved values carry over to the next session.
+
+## Questions
 
 <details>
 <summary>Will this stop every stutter in Cyberpunk 2077?</summary>
@@ -98,12 +83,27 @@ Yes. Every confirmed change creates a snapshot first, and restoring one returns 
 It runs on 64-bit Windows 10 and 11 and reads the game's own settings on startup, so the first screen already shows your current values rather than a blank form.
 </details>
 
-## Queries
+## Boundaries
 
-Cyberpunk 2077 Stutter Fix & Graphics Config Optimizer, cyberpunk 2077 stutter fix, cyberpunk 2077 graphics config, cyberpunk 2077 fps drops, cyberpunk 2077 hidden graphics settings, cyberpunk 2077 config editor, cyberpunk 2077 frame time benchmark, cyberpunk-2077, stutter-fix, graphics-config, fps-presets, frame-time, benchmark-comparison, config-editor, backup-restore, hidden-settings, night-city
+- Keep the tool to your own single-player save and never run it on a shared or competitive profile.
+- Record only frame times and settings that belong to your machine, and keep captured data local.
+- Restore a snapshot before you install any game patch, since updates rewrite many rendering values.
+- Read each setting's note before lowering it, because some values trade image clarity for a few frames.
+- Keep a copy of the snapshot you liked best, so a failed experiment never costs you a good evening.
 
-## No endorsement
+This build is for offline sessions and single-player modes. It does not interact with other players, modify game servers or bypass ownership checks. Read the notes on the landing page before your first launch.
 
-This is an independent utility with no approval from any publisher. Titles are named for compatibility only and remain trademarks of their owners. Back up your configuration before editing it.
+## Machine requirements
 
-<sub>1.0.0 · 2026 · MIT</sub>
+| Item | Detail |
+|---|---|
+| OS | Windows 10 or 11, 64-bit |
+| Game edition | Cyberpunk 2077 with Phantom Liberty installed |
+| Memory | 8 GB of RAM or more |
+| Graphics driver | A driver released in the last twelve months |
+
+## Rights and names
+
+Cyberpunk 2077 Optimizer is an independent project. It is not affiliated with, endorsed by, or sponsored by any game publisher. Game names and trademarks belong to their respective owners. Use the utility in the modes the game allows and keep a backup of your configuration before changing anything.
+
+<sub>Version 1.0.0 · 2026 · MIT License</sub>
